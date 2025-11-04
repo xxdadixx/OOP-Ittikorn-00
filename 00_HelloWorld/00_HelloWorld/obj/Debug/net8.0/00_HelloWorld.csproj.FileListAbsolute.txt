@@ -1,0 +1,14 @@
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\bin\Debug\net8.0\00_HelloWorld.exe
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\bin\Debug\net8.0\00_HelloWorld.deps.json
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\bin\Debug\net8.0\00_HelloWorld.runtimeconfig.json
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\bin\Debug\net8.0\00_HelloWorld.dll
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\bin\Debug\net8.0\00_HelloWorld.pdb
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\00_HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\00_HelloWorld.AssemblyInfoInputs.cache
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\00_HelloWorld.AssemblyInfo.cs
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\00_HelloWorld.csproj.CoreCompileInputs.cache
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\00_HelloWorld.dll
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\refint\00_HelloWorld.dll
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\00_HelloWorld.pdb
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\00_HelloWorld.genruntimeconfig.cache
+E:\Work\OOP\00_HelloWorld\00_HelloWorld\obj\Debug\net8.0\ref\00_HelloWorld.dll
